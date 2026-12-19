@@ -7,3 +7,21 @@
 [hidden]{display:none!important}
 
 .hero-inner{min-height:540px}.hero-sub{margin-bottom:19px}.portfolio-note{max-width:510px;margin:0 0 28px;color:#4f4a70}.portfolio-note strong{display:block;font-size:14px;margin-bottom:5px;color:#34305d}.portfolio-note p{font-size:14px;line-height:1.75;color:#565477;margin:0 0 5px}.portfolio-note a{font-size:13px;color:#594ac8;text-decoration:underline;text-underline-offset:3px}.design-references{padding-top:0;padding-bottom:38px}.design-references h2{font-size:19px;letter-spacing:-.02em;margin:0 0 8px}.design-references p{font-size:14px;color:#64748b;margin:0}@media(max-width:720px){.hero-inner{min-height:530px;padding-block:54px 58px}.portfolio-note{max-width:420px;margin-inline:auto}.portfolio-note p{font-size:14px}}
+
+/* Evaluation targets and simulated evaluation */
+.outcome-targets{border-top:1px solid #dedeee;padding-top:16px;margin:0 0 18px}
+.outcome-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;font-weight:650;font-size:15px;color:#332d64;margin-bottom:12px}
+.outcome-heading span{font-weight:400;font-size:13px;color:#62647a}
+.outcome-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.outcome-grid>div{background:#f4f2fc;border:1px solid #e7e3f4;border-radius:10px;padding:10px 8px;display:flex;flex-direction:column;gap:4px}
+.outcome-grid strong{font-size:clamp(18px,2.1vw,25px);line-height:1.25;color:#5145ad;font-variant-numeric:tabular-nums;white-space:nowrap}
+.outcome-grid span{font-size:13px;line-height:1.45;color:#514d68}
+.project-info p.outcome-detail,.case-intro p.outcome-detail{font-size:14px;line-height:1.65;margin:12px 0 0;color:#565970}
+.evaluation-note{border-left:3px solid #8070be;background:#f6f4fc;padding:14px 16px;border-radius:0 10px 10px 0}
+.eval-item{padding:16px 0;border-bottom:1px solid #e5e5ef}
+.eval-item h4{font-size:17px;color:#37305f;margin:0 0 10px}
+.eval-bars{display:grid;gap:12px;margin:16px 0 20px}
+.eval-bars>div{display:grid;grid-template-columns:76px minmax(0,1fr) 65px;align-items:center;gap:10px;font-size:14px;color:#534f68}
+.eval-bars i{display:block;width:var(--bar);min-height:20px;border-radius:4px;background:var(--bar-color,#6e5cce)}
+.eval-bars strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:420px){.outcome-grid{gap:5px}.outcome-grid>div{padding:8px 5px}.outcome-grid span{font-size:12px}.eval-bars>div{grid-template-columns:64px minmax(0,1fr) 56px;gap:6px;font-size:13px}}
